@@ -613,11 +613,6 @@ button {
   /* убираем стандартный маркер */
 }
 
-.faq-section {
-  background-color: #111;
-  color: #fff;
-}
-
 .faq-title {
   font-size: 32px;
   font-weight: 400;
