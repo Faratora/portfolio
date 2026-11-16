@@ -485,16 +485,6 @@ h2 {
   margin-top: 12px;
 }
 
-ul li::before {
-  content: "";
-  margin-right: -20px;
-  /* ← расстояние между маркером и текстом */
-  display: inline-block;
-  width: 1em;
-  /* можно настроить ширину */
-  color: #fff;
-}
-
 .package-features li {
   margin-bottom: 4px;
 }
