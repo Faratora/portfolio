@@ -141,6 +141,9 @@ nav ul {
 
 .hero-block__right {
   grid-area: right;
+  display: grid;
+  margin-top: -113px;
+  /* картинка средняя */
 }
 
 /* вертикальный блок */
@@ -279,12 +282,6 @@ nav ul {
 
 .arrow-change {
   padding-right: 8px;
-}
-
-.hero-block__right {
-  display: grid;
-  margin-top: -113px;
-  /* картинка средняя */
 }
 
 .img-top {
