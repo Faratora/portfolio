@@ -132,6 +132,11 @@ nav ul {
 
 .hero-block__center {
   grid-area: center;
+  display: grid;
+  place-items: center;
+  /* по вертикали */
+  justify-content: center;
+  /* по горизонтали */
 }
 
 .hero-block__right {
@@ -274,14 +279,6 @@ nav ul {
 
 .arrow-change {
   padding-right: 8px;
-}
-
-.hero-block__center {
-  display: grid;
-  place-items: center;
-  /* по вертикали */
-  justify-content: center;
-  /* по горизонтали */
 }
 
 .hero-block__right {
