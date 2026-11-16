@@ -652,30 +652,6 @@ details:not(:first-child) {
   /* padding: 40px 0; */
 }
 
-summary {
-  display: flex;
-  align-items: center;
-  /* ← выравнивание по вертикали */
-  justify-content: space-between;
-  /* текст слева, + справа */
-  font-size: 20px;
-  font-weight: 400;
-  line-height: 28px;
-  text-transform: uppercase;
-  cursor: pointer;
-  outline: none;
-  list-style: none;
-  padding-top: 0;
-}
-
-/* линия между пунктами */
-summary {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid #ccc;
-}
-
 summary::after {
   content: url("assets/svg/plus.svg");
   /* путь к картинке */
