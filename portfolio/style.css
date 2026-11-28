@@ -695,6 +695,7 @@ details[open] summary::after {
 
 .signup-form form {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
   gap: 8px;
@@ -703,6 +704,7 @@ details[open] summary::after {
 
 .signup-form input {
   width: 380px;
+  max-width: 100%;
   padding: 0 12px;
   font-size: 1rem;
   font-family: Oswald;
@@ -712,7 +714,6 @@ details[open] summary::after {
   /* 150% */
   text-transform: uppercase;
   padding: 15px 10px;
-  margin: 0 auto;
 }
 
 .signup-form button {
